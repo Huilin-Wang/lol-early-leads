@@ -1,2 +1,21 @@
-# lol-early-leads
-This is a project for UCSD DSC80 final project and has conducted a research on a 2022 League of Legends dataset.
+# How Much Do Early Leads Decide Pro League of Legends Games?
+
+By Huilin Wang
+
+---
+
+## Introduction
+
+## Data Cleaning and Exploratory Data Analysis
+
+## Assessment of Missingness
+
+## Hypothesis Testing
+
+## Framing a Prediction Problem
+
+## Baseline Model
+
+## Final Model
+
+## Fairness Analysis
